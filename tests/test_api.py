@@ -25,6 +25,12 @@ def test_health_and_root_endpoints() -> None:
     assert root_resp.status_code == 200
     assert root_resp.json()["endpoint"] == "POST /optimize-portfolio"
 
+    docs_resp = client.get("/docs")
+    assert docs_resp.status_code == 200
+    assert "text/html" in docs_resp.headers["content-type"]
+    assert "cold-start-banner" in docs_resp.text
+    assert "El servidor en Render" in docs_resp.text
+
 
 def test_optimize_portfolio_prompt_curl_example() -> None:
     """Replicates the exact example from the prompt: risk_level=1.0, max_weight=0.15."""
