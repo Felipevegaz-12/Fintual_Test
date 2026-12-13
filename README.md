@@ -2,7 +2,7 @@
 
 Servicio REST en Python (FastAPI) para estimar portafolios óptimos a partir de retornos diarios en formato CSV, desarrollado para el ejercicio técnico del equipo de Inversiones de Fintual.
 
-> **URL del servicio desplegado en Render:** `<PENDIENTE_DE_COMPLETAR_TRAS_DEPLOY_EN_RENDER>`  
+> **URL del servicio desplegado en Render:** `https://fintual-portfolio-optimizer-rc86.onrender.com`  
 > Documentación interactiva OpenAPI disponible en `/docs` y *health check* en `/health`.
 
 ---
